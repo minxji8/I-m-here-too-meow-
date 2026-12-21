@@ -1,0 +1,14 @@
+{
+  "name": "nado-isseonyang-multiplayer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "나도 있어냥 실시간 2인 멀티플레이 서버",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
